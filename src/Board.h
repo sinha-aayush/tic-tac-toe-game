@@ -7,7 +7,8 @@ public:
     void display() const;
     bool place(int position, char mark);   // position is 1-9
     bool isFull() const;
-    bool hasWon(char mark) const;          // NEW
+    bool hasWon(char mark) const;
+    void reset();                          // NEW
     char at(int index) const { return cells_[index]; }
 
 private:
