@@ -50,3 +50,7 @@ bool Board::hasWon(char mark) const {
     }
     return false;
 }
+
+void Board::reset() {
+    cells_.fill(' ');
+}
